@@ -7,6 +7,10 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — `corridor diff` (#1040)
+
+- `corridor diff <old.yaml> <new.yaml>` lists what changed between two manifests as `security-critical`, `pricing/limits` or `metadata`, and exits 3 when anything security-critical did.
+
 ### Added — signed receipt types and schema (#842)
 
 - `@corridor/receipts` defines the shared `Receipt` type and Zod schema, including provenance, SEP status values and decimal-string `Money` amounts.
