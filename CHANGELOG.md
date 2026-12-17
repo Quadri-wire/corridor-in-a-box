@@ -7,6 +7,10 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — route plan replay (#991)
+
+- `replayRoutePlan(snapshot)` in `@corridor/router/testing` runs `planRoutes()` offline on recorded inputs and reports the winner diff and each offer's score breakdown. Two snapshots in `tests/fixtures/route-plans/` hold the current ranking in place.
+
 ### Added — signed receipt types and schema (#842)
 
 - `@corridor/receipts` defines the shared `Receipt` type and Zod schema, including provenance, SEP status values and decimal-string `Money` amounts.
