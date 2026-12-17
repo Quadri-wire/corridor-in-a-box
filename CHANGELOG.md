@@ -7,6 +7,11 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — anchor suspensions in the registry (#971)
+
+- `suspend(domain, reason, suspended_until)` and `lift_suspension(domain)`, admin-only, and `suspension(domain)` to read the one in force. Reasons are `StaleToml`, `Sep31Down` and `AdminHold`. It ends at `suspended_until` by the ledger's clock, not by storage TTL, and existing records are untouched.
+- `AnchorRegistry.getSuspension()` decodes it. The deployed registry needs an upgrade first; until then it answers `null` and `pnpm preflight:registry` reports `registry.suspension` as missing without blocking attestations.
+
 ### Added — signed receipt types and schema (#842)
 
 - `@corridor/receipts` defines the shared `Receipt` type and Zod schema, including provenance, SEP status values and decimal-string `Money` amounts.
