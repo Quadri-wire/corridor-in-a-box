@@ -7,6 +7,10 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — `corridor diff` (#1040)
+
+- `corridor diff <old.yaml> <new.yaml>` lists what changed between two manifests as `security-critical`, `pricing/limits` or `metadata`, and exits 3 when anything security-critical did.
+
 ### Added — route plan replay (#991)
 
 - `replayRoutePlan(snapshot)` in `@corridor/router/testing` runs `planRoutes()` offline on recorded inputs and reports the winner diff and each offer's score breakdown. Two snapshots in `tests/fixtures/route-plans/` hold the current ranking in place.
