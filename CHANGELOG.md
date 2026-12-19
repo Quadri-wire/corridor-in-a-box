@@ -7,6 +7,10 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — testanchor callback finding (#949)
+
+- `pnpm record:callbacks` opens SEP-6 and SEP-24 deposits on SDF's test anchor and records every callback exactly as received. Run on 2026-12-17, none arrived: `docs/testanchor-callbacks.md`.
+
 ### Added — receipts privacy proposal (#957)
 
 - `docs/receipts-privacy.md` classifies every SEP-6, SEP-24 and SEP-31 transaction field and proposes publishing a hash commitment on chain, never the body.
