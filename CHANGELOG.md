@@ -12,6 +12,18 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 - `suspend(domain, reason, suspended_until)` and `lift_suspension(domain)`, admin-only, and `suspension(domain)` to read the one in force. Reasons are `StaleToml`, `Sep31Down` and `AdminHold`. It ends at `suspended_until` by the ledger's clock, not by storage TTL, and existing records are untouched.
 - `AnchorRegistry.getSuspension()` decodes it. The deployed registry needs an upgrade first; until then it answers `null` and `pnpm preflight:registry` reports `registry.suspension` as missing without blocking attestations.
 
+### Added — testanchor callback finding (#949)
+
+- `pnpm record:callbacks` opens SEP-6 and SEP-24 deposits on SDF's test anchor and records every callback exactly as received. Run on 2026-12-17, none arrived: `docs/testanchor-callbacks.md`.
+
+### Added — receipts privacy proposal (#957)
+
+- `docs/receipts-privacy.md` classifies every SEP-6, SEP-24 and SEP-31 transaction field and proposes publishing a hash commitment on chain, never the body.
+
+### Added — receipts guide for anchors (#959)
+
+- `docs/receipts-for-anchors.md`: how an anchor enables callback signing, publishes `SIGNING_KEY` and rotates it, with the Anchor Platform settings for each step.
+
 ### Added — signed receipt types and schema (#842)
 
 - `@corridor/receipts` defines the shared `Receipt` type and Zod schema, including provenance, SEP status values and decimal-string `Money` amounts.
