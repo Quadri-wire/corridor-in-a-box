@@ -7,6 +7,10 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — route plan replay (#991)
+
+- `replayRoutePlan(snapshot)` in `@corridor/router/testing` runs `planRoutes()` offline on recorded inputs and reports the winner diff and each offer's score breakdown. Two snapshots in `tests/fixtures/route-plans/` hold the current ranking in place.
+
 ### Added — anchor suspensions in the registry (#971)
 
 - `suspend(domain, reason, suspended_until)` and `lift_suspension(domain)`, admin-only, and `suspension(domain)` to read the one in force. Reasons are `StaleToml`, `Sep31Down` and `AdminHold`. It ends at `suspended_until` by the ledger's clock, not by storage TTL, and existing records are untouched.
