@@ -1368,12 +1368,12 @@ every current SEP and probe bit set. It prints one line and exits 1 when anythin
 
 The nightly `attest-anchors` workflow runs it before `pnpm attest`:
 
-| Preflight finds                                       | Submit step | Run   |
-| ----------------------------------------------------- | ----------- | ----- |
-| nothing behind                                        | runs        | green |
-| only the receive functions (`NON_BLOCKING_FUNCTIONS`) | runs        | red   |
-| a rejected bit or any other missing function          | skipped     | red   |
-| an answer it cannot interpret (RPC down, ...)         | skipped     | red   |
+| Preflight finds                               | Submit step | Run   |
+| --------------------------------------------- | ----------- | ----- |
+| nothing behind                                | runs        | green |
+| only functions in `NON_BLOCKING_FUNCTIONS`    | runs        | red   |
+| a rejected bit or any other missing function  | skipped     | red   |
+| an answer it cannot interpret (RPC down, ...) | skipped     | red   |
 
 ### Upgrading
 
